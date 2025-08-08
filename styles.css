@@ -1,0 +1,154 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom, #fffaf0, #ffecd2);
+  padding: 40px 20px;
+  color: #333;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+h1 {
+  color: #ff7043;
+  margin-bottom: 0.5rem;
+  font-size: 2.5rem;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+}
+
+input {
+  padding: 12px;
+  width: 300px;
+  max-width: 90%;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  padding: 12px 20px;
+  background: #ff7043;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #e95e2f;
+}
+
+#suggestions {
+  max-width: 300px;
+  margin: 0 auto 10px;
+  background: white;
+  border: 1px solid #ccc;
+  border-top: none;
+  text-align: left;
+  position: relative;
+  z-index: 10;
+}
+
+.suggestion-item {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.suggestion-item:hover {
+  background-color: #f9f9f9;
+}
+
+#recipeOutput {
+  margin-top: 30px;
+  text-align: left;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  white-space: normal;
+}
+
+.recipe-image {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.bookmark-row {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-bottom: 15px;
+  font-weight: 500;
+  color: #555;
+}
+
+.bookmark-label {
+  margin-right: 10px;
+}
+
+.bookmark-btn {
+  background: #ffe0b2;
+  border: none;
+  font-size: 1rem;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.bookmark-btn:hover {
+  background: #ffcc80;
+}
+
+.favorites-title {
+  margin-top: 40px;
+  font-size: 1.5rem;
+  color: #333;
+}
+
+#favoritesList {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+#favoritesList li {
+  padding: 8px 10px;
+  background: #fff4ec;
+  margin-top: 10px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.ingredient {
+  display: block;
+  font-size: 16px;
+  margin: 5px 0;
+  cursor: pointer;
+}
+
+.ingredient input[type="checkbox"] {
+  margin-right: 8px;
+  transform: scale(1.1);
+}
+
+.ingredient input[type="checkbox"]:checked + span {
+  text-decoration: line-through;
+  color: gray;
+}

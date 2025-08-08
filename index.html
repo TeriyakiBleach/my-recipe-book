@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>🍽 My Recipe App</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .ingredient {
+      display: block;
+      font-size: 16px;
+      margin: 5px 0;
+      cursor: pointer;
+    }
+    .ingredient input[type="checkbox"] {
+      margin-right: 8px;
+      transform: scale(1.1);
+    }
+    .ingredient input[type="checkbox"]:checked + span {
+      text-decoration: line-through;
+      color: gray;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🍽 My Recipe Book</h1>
+    <p class="subtitle">Search and save your favorite custom recipes!</p>
+
+    <input type="text" id="searchInput" placeholder="Try: chicken noodle soup" autocomplete="off" />
+    <div id="suggestions"></div>
+
+    <button id="searchButton">Search</button>
+
+    <div id="recipeOutput"></div>
+
+    <h2 class="favorites-title">⭐ Bookmarked Recipes</h2>
+    <ul id="favoritesList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
